@@ -20,3 +20,38 @@ $ echo 'gem "tectonic", github: tectonic-typesetting/tectonic-ruby' >> Gemfile
 $ bundle install --path /path/to/directory/you/want
 ```
 
+## Debian/Ubuntu
+
+## Install gem in your system
+
+```shell
+$ sudo apt-get install libfontconfig1-dev libgraphite2-dev libharfbuzz-dev libicu-dev libssl-dev zlib1g-dev
+$ gem install specific_install # To install from GitHub
+$ gem specific_install https://github.com/tectonic-typesetting/tectonic-ruby # Install from GitHub
+```
+
+## Install gem in your project
+
+```shell
+$ sudo apt-get install libfontconfig1-dev libgraphite2-dev libharfbuzz-dev libicu-dev libssl-dev zlib1g-dev
+$ echo 'gem "tectonic", github: tectonic-typesetting/tectonic-ruby' >> Gemfile
+$ bundle install --path /path/to/directory/you/want
+```
+
+## CentOS/Fedora
+
+## Install gem in your system
+
+```shell
+$ sudo dnf install fontconfig-devel graphite2-devel harfbuzz-devel libicu-devel openssl-devel zlib-devel
+$ gem install specific_install # To install from GitHub
+$ gem specific_install https://github.com/tectonic-typesetting/tectonic-ruby # Install from GitHub
+```
+
+## Install gem in your project
+
+```shell
+$ sudo dnf install fontconfig-devel graphite2-devel harfbuzz-devel libicu-devel openssl-devel zlib-devel
+$ echo 'gem "tectonic", github: tectonic-typesetting/tectonic-ruby' >> Gemfile
+$ bundle install --path /path/to/directory/you/want
+```
