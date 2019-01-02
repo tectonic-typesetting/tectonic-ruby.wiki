@@ -55,3 +55,8 @@ $ sudo dnf install fontconfig-devel graphite2-devel harfbuzz-devel libicu-devel 
 $ echo 'gem "tectonic", github: tectonic-typesetting/tectonic-ruby' >> Gemfile
 $ bundle install --path /path/to/directory/you/want
 ```
+
+# Trouble Shooting
+
+- Installation is success but it doesn't work (`... libharfbuzz-icu.so.0 no such file or directory ...`) ... 
+  - Try to set `LD_LIBRARY_PATH`
